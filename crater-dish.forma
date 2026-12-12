@@ -1,0 +1,6 @@
+units("mm")
+dish = revolve([(0,0),(44,0),(47,3),(47,13),(45,15),(0,15)],segs=64)
+large_crater = sphere(21) | move(-18,1,26)
+medium_crater = sphere(15) | move(19,-15,22)
+small_crater = sphere(12) | move(18,18,20)
+crater_dish = dish | cut(large_crater) | cut(medium_crater) | cut(small_crater) | mat("lunar clay",color=(0.72,0.60,0.82),roughness=0.72)
